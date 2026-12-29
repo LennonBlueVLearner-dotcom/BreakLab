@@ -1,0 +1,12 @@
+frame,pass,check
+27,1,natural flight
+36,1,world clock advances
+51,1,held age
+176,1,automatic cleanup
+193,1,natural flight
+202,1,world clock advances
+217,1,held age
+342,1,automatic cleanup
+350,1,all frame files written
+350,1,write data
+350,1,budget nonnegative

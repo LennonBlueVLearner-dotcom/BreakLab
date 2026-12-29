@@ -1,0 +1,38 @@
+{
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Category": "Samples",
+    "Description": "BreakLab / interactive impact and fracture studies",
+    "Modules": [
+        {
+            "Name": "BreakLab",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ],
+    "Plugins": [
+        {
+            "Name": "BurstLite",
+            "Enabled": true
+        },
+        {
+            "Name": "ProceduralMeshComponent",
+            "Enabled": true
+        },
+        {
+            "Name": "AndroidFileServer",
+            "Enabled": false
+        },
+        {
+            "Name": "EnhancedInput",
+            "Enabled": true
+        },
+        {
+            "Name": "PythonScriptPlugin",
+            "Enabled": true,
+            "TargetAllowList": [
+                "Editor"
+            ]
+        }
+    ]
+}

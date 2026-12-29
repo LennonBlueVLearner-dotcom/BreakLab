@@ -1,0 +1,66 @@
+frame,pass,check
+18,1,immediate impact while cuts run on worker
+18,1,retain visible shell without gameplay collision until ready
+18,1,reserves maximum before background cut
+43,1,completion and timing
+43,1,finish in paused pose
+43,1,hide source at geometry submission
+43,1,reservation corrected to final count
+47,1,same topology for immediate and worker paths
+56,1,admitted pending effect
+56,1,reset drains in-flight job
+56,1,admitted pending effect
+56,1,reset drains in-flight job
+56,1,admitted pending effect
+56,1,reset drains in-flight job
+56,1,admitted pending effect
+56,1,reset drains in-flight job
+58,1,background without accents
+58,1,pending work outlives source
+92,1,no held reservations after deletion
+92,1,one shared snapshot for twelve parts
+92,1,logical break for each sub-part
+92,1,logical break for each sub-part
+92,1,logical break for each sub-part
+92,1,logical break for each sub-part
+92,1,logical break for each sub-part
+92,1,logical break for each sub-part
+92,1,logical break for each sub-part
+92,1,logical break for each sub-part
+92,1,shared per-frame admissions
+92,1,concurrent pending and active budget
+93,1,logical break for each sub-part
+93,1,logical break for each sub-part
+93,1,logical break for each sub-part
+93,1,logical break for each sub-part
+93,1,shared per-frame admissions
+93,1,concurrent pending and active budget
+128,1,six simultaneous batches
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,admitted and skipped parts both hidden
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,restore visibility and collision across parts
+128,1,multi-part cleanup
+128,1,all frame files written
+128,1,write data
+128,1,budget nonnegative

@@ -1,0 +1,17 @@
+body,phase,clock_seconds,visible_batches
+Glass,ready,0.000000,1
+Glass,contact,0.033333,2
+Glass,spray,0.100000,2
+Glass,holdA,0.150000,2
+Glass,holdB,0.150000,2
+Glass,resume,0.400000,2
+Glass,land,1.033333,2
+Glass,clear,2.100000,0
+Clay,ready,0.000000,1
+Clay,contact,0.033333,2
+Clay,spray,0.100000,2
+Clay,holdA,0.150000,2
+Clay,holdB,0.150000,2
+Clay,resume,0.400000,2
+Clay,land,1.033333,2
+Clay,clear,2.100000,0

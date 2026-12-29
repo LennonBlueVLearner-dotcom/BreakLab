@@ -1,0 +1,782 @@
+{
+  "meta": {
+    "target": "Pack",
+    "cpu": "Intel(R) Core(TM) Ultra 9 275HX",
+    "gpu": "NVIDIA GeForce RTX 5080 Laptop GPU",
+    "size": "1600 × 900",
+    "run": "2026.12.29-09.40.17",
+    "checks": {
+      "Test": 42,
+      "Soak": 1503,
+      "Perf": 20,
+      "Input": 22,
+      "Motion": 11,
+      "Shots": 19
+    }
+  },
+  "impact": [
+    {
+      "body": "window",
+      "tier": 0,
+      "pieces": 30,
+      "chips": 12,
+      "sections": 1,
+      "vertices": 324,
+      "triangles": 240,
+      "strike_us": [
+        109.9,
+        151.9
+      ],
+      "reset_us": [
+        91.5,
+        120.3
+      ]
+    },
+    {
+      "body": "window",
+      "tier": 1,
+      "pieces": 64,
+      "chips": 46,
+      "sections": 2,
+      "vertices": 944,
+      "triangles": 1085,
+      "strike_us": [
+        240.6,
+        277.8
+      ],
+      "reset_us": [
+        112.7,
+        135.4
+      ]
+    },
+    {
+      "body": "window",
+      "tier": 2,
+      "pieces": 132,
+      "chips": 90,
+      "sections": 2,
+      "vertices": 1812,
+      "triangles": 2145,
+      "strike_us": [
+        368.4,
+        402.5
+      ],
+      "reset_us": [
+        132.7,
+        154.7
+      ]
+    },
+    {
+      "body": "vase",
+      "tier": 0,
+      "pieces": 29,
+      "chips": 10,
+      "sections": 1,
+      "vertices": 475,
+      "triangles": 473,
+      "strike_us": [
+        87.55,
+        314.1
+      ],
+      "reset_us": [
+        103.1,
+        354.8
+      ]
+    },
+    {
+      "body": "vase",
+      "tier": 1,
+      "pieces": 61,
+      "chips": 36,
+      "sections": 2,
+      "vertices": 2691,
+      "triangles": 4643,
+      "strike_us": [
+        340.45,
+        927.4
+      ],
+      "reset_us": [
+        123.05,
+        319.3
+      ]
+    },
+    {
+      "body": "vase",
+      "tier": 2,
+      "pieces": 105,
+      "chips": 76,
+      "sections": 2,
+      "vertices": 10626,
+      "triangles": 9088,
+      "strike_us": [
+        1260.05,
+        2231.8
+      ],
+      "reset_us": [
+        242.3,
+        586.2
+      ]
+    }
+  ],
+  "frame": [
+    {
+      "body": "window",
+      "tier": -1,
+      "wall_ms": [
+        2.4717,
+        3.2967
+      ],
+      "game_ms": [
+        1.0627,
+        1.3503
+      ],
+      "render_ms": [
+        2.4215,
+        3.2225
+      ],
+      "gpu_ms": [
+        2.429,
+        3.5523
+      ],
+      "draws": [
+        35.0,
+        35.0
+      ],
+      "primitives": [
+        30945.0,
+        30945.0
+      ]
+    },
+    {
+      "body": "window",
+      "tier": 0,
+      "wall_ms": [
+        2.1774,
+        2.8834
+      ],
+      "game_ms": [
+        0.9128,
+        1.2534
+      ],
+      "render_ms": [
+        2.156,
+        2.7285
+      ],
+      "gpu_ms": [
+        2.149,
+        3.3584
+      ],
+      "draws": [
+        32.0,
+        35.0
+      ],
+      "primitives": [
+        31303.0,
+        34843.0
+      ]
+    },
+    {
+      "body": "window",
+      "tier": 1,
+      "wall_ms": [
+        2.4074,
+        3.1153
+      ],
+      "game_ms": [
+        0.9817,
+        1.284
+      ],
+      "render_ms": [
+        2.3772,
+        3.0853
+      ],
+      "gpu_ms": [
+        2.3571,
+        3.9071
+      ],
+      "draws": [
+        32.0,
+        35.0
+      ],
+      "primitives": [
+        31908.0,
+        35448.0
+      ]
+    },
+    {
+      "body": "window",
+      "tier": 2,
+      "wall_ms": [
+        2.2797,
+        3.0746
+      ],
+      "game_ms": [
+        0.9648,
+        1.2619
+      ],
+      "render_ms": [
+        2.2459,
+        3.0158
+      ],
+      "gpu_ms": [
+        2.2656,
+        3.3559
+      ],
+      "draws": [
+        32.0,
+        35.0
+      ],
+      "primitives": [
+        32968.0,
+        36508.0
+      ]
+    },
+    {
+      "body": "vase",
+      "tier": -1,
+      "wall_ms": [
+        2.0178,
+        2.7036
+      ],
+      "game_ms": [
+        0.8609,
+        1.1705
+      ],
+      "render_ms": [
+        1.9812,
+        2.6812
+      ],
+      "gpu_ms": [
+        1.9592,
+        2.9025
+      ],
+      "draws": [
+        36.0,
+        36.0
+      ],
+      "primitives": [
+        37967.0,
+        37967.0
+      ]
+    },
+    {
+      "body": "vase",
+      "tier": 0,
+      "wall_ms": [
+        2.2069,
+        3.5719
+      ],
+      "game_ms": [
+        1.0289,
+        1.3665
+      ],
+      "render_ms": [
+        2.1734,
+        3.5307
+      ],
+      "gpu_ms": [
+        2.2161,
+        3.481
+      ],
+      "draws": [
+        32.0,
+        32.0
+      ],
+      "primitives": [
+        31191.0,
+        31191.0
+      ]
+    },
+    {
+      "body": "vase",
+      "tier": 1,
+      "wall_ms": [
+        2.6144,
+        4.026
+      ],
+      "game_ms": [
+        1.1022,
+        1.452
+      ],
+      "render_ms": [
+        2.5924,
+        3.9176
+      ],
+      "gpu_ms": [
+        2.5963,
+        3.9881
+      ],
+      "draws": [
+        33.0,
+        33.0
+      ],
+      "primitives": [
+        39413.0,
+        39413.0
+      ]
+    },
+    {
+      "body": "vase",
+      "tier": 2,
+      "wall_ms": [
+        2.2222,
+        3.0561
+      ],
+      "game_ms": [
+        0.9454,
+        1.2361
+      ],
+      "render_ms": [
+        2.1902,
+        2.9717
+      ],
+      "gpu_ms": [
+        2.1898,
+        3.1454
+      ],
+      "draws": [
+        33.0,
+        33.0
+      ],
+      "primitives": [
+        48048.0,
+        48048.0
+      ]
+    }
+  ],
+  "integrated": {
+    "gpu": "Intel(R) Graphics",
+    "size": "1280 × 720",
+    "frames": [
+      {
+        "body": "window",
+        "tier": -1,
+        "wall_ms": [
+          5.7941,
+          11.7237
+        ],
+        "game_ms": [
+          1.4213,
+          1.856
+        ],
+        "render_ms": [
+          3.4204,
+          5.3345
+        ],
+        "gpu_ms": [
+          5.7572,
+          10.9858
+        ],
+        "draws": [
+          35.0,
+          35.0
+        ],
+        "primitives": [
+          30945.0,
+          30945.0
+        ]
+      },
+      {
+        "body": "window",
+        "tier": 0,
+        "wall_ms": [
+          4.642,
+          8.222
+        ],
+        "game_ms": [
+          1.3047,
+          1.6023
+        ],
+        "render_ms": [
+          3.0468,
+          4.4036
+        ],
+        "gpu_ms": [
+          4.5223,
+          7.9015
+        ],
+        "draws": [
+          32.0,
+          35.0
+        ],
+        "primitives": [
+          31303.0,
+          34843.0
+        ]
+      },
+      {
+        "body": "window",
+        "tier": 1,
+        "wall_ms": [
+          5.2822,
+          9.1935
+        ],
+        "game_ms": [
+          1.4508,
+          1.7717
+        ],
+        "render_ms": [
+          3.5103,
+          5.0457
+        ],
+        "gpu_ms": [
+          5.1648,
+          9.1076
+        ],
+        "draws": [
+          32.0,
+          35.0
+        ],
+        "primitives": [
+          31908.0,
+          35448.0
+        ]
+      },
+      {
+        "body": "window",
+        "tier": 2,
+        "wall_ms": [
+          5.3572,
+          9.448
+        ],
+        "game_ms": [
+          1.4808,
+          1.87
+        ],
+        "render_ms": [
+          3.7397,
+          4.7788
+        ],
+        "gpu_ms": [
+          5.1949,
+          9.0288
+        ],
+        "draws": [
+          32.0,
+          35.0
+        ],
+        "primitives": [
+          32968.0,
+          36508.0
+        ]
+      },
+      {
+        "body": "vase",
+        "tier": -1,
+        "wall_ms": [
+          4.4711,
+          7.1139
+        ],
+        "game_ms": [
+          1.3196,
+          1.6351
+        ],
+        "render_ms": [
+          3.1223,
+          4.1447
+        ],
+        "gpu_ms": [
+          4.3728,
+          6.7598
+        ],
+        "draws": [
+          36.0,
+          36.0
+        ],
+        "primitives": [
+          37967.0,
+          37967.0
+        ]
+      },
+      {
+        "body": "vase",
+        "tier": 0,
+        "wall_ms": [
+          4.5523,
+          10.1929
+        ],
+        "game_ms": [
+          1.3347,
+          1.7009
+        ],
+        "render_ms": [
+          3.2781,
+          5.2162
+        ],
+        "gpu_ms": [
+          4.4406,
+          10.2767
+        ],
+        "draws": [
+          32.0,
+          32.0
+        ],
+        "primitives": [
+          31191.0,
+          31191.0
+        ]
+      },
+      {
+        "body": "vase",
+        "tier": 1,
+        "wall_ms": [
+          5.9243,
+          12.6413
+        ],
+        "game_ms": [
+          1.4534,
+          2.1241
+        ],
+        "render_ms": [
+          3.5796,
+          5.5242
+        ],
+        "gpu_ms": [
+          5.8618,
+          13.8
+        ],
+        "draws": [
+          33.0,
+          33.0
+        ],
+        "primitives": [
+          39413.0,
+          39413.0
+        ]
+      },
+      {
+        "body": "vase",
+        "tier": 2,
+        "wall_ms": [
+          5.7865,
+          9.914
+        ],
+        "game_ms": [
+          1.4814,
+          1.996
+        ],
+        "render_ms": [
+          3.5913,
+          5.2839
+        ],
+        "gpu_ms": [
+          5.606,
+          9.3266
+        ],
+        "draws": [
+          33.0,
+          33.0
+        ],
+        "primitives": [
+          48048.0,
+          48048.0
+        ]
+      }
+    ]
+  },
+  "onset": [
+    {
+      "body": "window",
+      "tier": -1,
+      "first_ms": [
+        5.718,
+        7.9752
+      ],
+      "window_ms": [
+        5.6181,
+        7.433
+      ],
+      "max_ms": 19.596402,
+      "strike_ms": [
+        0.0,
+        0.0
+      ],
+      "max_strike_ms": 0.0
+    },
+    {
+      "body": "window",
+      "tier": 0,
+      "first_ms": [
+        5.3688,
+        6.7531
+      ],
+      "window_ms": [
+        4.9788,
+        7.0748
+      ],
+      "max_ms": 13.068199,
+      "strike_ms": [
+        0.3771,
+        0.5711
+      ],
+      "max_strike_ms": 0.6735
+    },
+    {
+      "body": "window",
+      "tier": 1,
+      "first_ms": [
+        5.6235,
+        8.0992
+      ],
+      "window_ms": [
+        5.7338,
+        8.0053
+      ],
+      "max_ms": 30.634299,
+      "strike_ms": [
+        0.5436,
+        0.6665
+      ],
+      "max_strike_ms": 0.7225
+    },
+    {
+      "body": "window",
+      "tier": 2,
+      "first_ms": [
+        5.3321,
+        7.7939
+      ],
+      "window_ms": [
+        5.608,
+        7.4633
+      ],
+      "max_ms": 33.856601,
+      "strike_ms": [
+        0.6466,
+        0.787
+      ],
+      "max_strike_ms": 0.7936
+    },
+    {
+      "body": "vase",
+      "tier": -1,
+      "first_ms": [
+        4.605,
+        6.6239
+      ],
+      "window_ms": [
+        4.7571,
+        6.5298
+      ],
+      "max_ms": 35.4947,
+      "strike_ms": [
+        0.0,
+        0.0
+      ],
+      "max_strike_ms": 0.0
+    },
+    {
+      "body": "vase",
+      "tier": 0,
+      "first_ms": [
+        4.7416,
+        5.8883
+      ],
+      "window_ms": [
+        4.8301,
+        6.779
+      ],
+      "max_ms": 35.171703,
+      "strike_ms": [
+        0.3963,
+        0.5505
+      ],
+      "max_strike_ms": 0.5673
+    },
+    {
+      "body": "vase",
+      "tier": 1,
+      "first_ms": [
+        4.9006,
+        6.0562
+      ],
+      "window_ms": [
+        5.5902,
+        7.4313
+      ],
+      "max_ms": 11.992902,
+      "strike_ms": [
+        1.0033,
+        1.1215
+      ],
+      "max_strike_ms": 1.1382
+    },
+    {
+      "body": "vase",
+      "tier": 2,
+      "first_ms": [
+        5.5308,
+        6.6423
+      ],
+      "window_ms": [
+        5.6804,
+        7.5658
+      ],
+      "max_ms": 29.770698,
+      "strike_ms": [
+        2.3079,
+        2.9492
+      ],
+      "max_strike_ms": 3.1302
+    }
+  ],
+  "crowd": [
+    {
+      "mode": 0,
+      "attempts": 0,
+      "active": 0,
+      "pieces": 0,
+      "wall_ms": [
+        4.6051,
+        6.4461
+      ],
+      "max_ms": 10.735698,
+      "gpu_ms": [
+        4.5877,
+        6.4452
+      ]
+    },
+    {
+      "mode": 1,
+      "attempts": 12,
+      "active": 6,
+      "pieces": 582,
+      "wall_ms": [
+        2.3874,
+        6.8586
+      ],
+      "max_ms": 19.936401,
+      "gpu_ms": [
+        5.5706,
+        7.2264
+      ],
+      "flying_frames": 459,
+      "flying_ms": [
+        2.8044,
+        7.0397
+      ],
+      "flying_max_ms": 19.936401
+    },
+    {
+      "mode": 2,
+      "attempts": 12,
+      "active": 4,
+      "pieces": 388,
+      "wall_ms": [
+        2.2822,
+        3.7584
+      ],
+      "max_ms": 16.9551,
+      "gpu_ms": [
+        5.2163,
+        6.8642
+      ],
+      "flying_frames": 381,
+      "flying_ms": [
+        2.2057,
+        3.935
+      ],
+      "flying_max_ms": 11.077501
+    }
+  ]
+}

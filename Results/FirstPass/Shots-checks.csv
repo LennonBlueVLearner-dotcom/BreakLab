@@ -1,0 +1,20 @@
+frame,pass,check
+30,1,03-Crack
+36,1,03b-Window
+42,1,04-Window
+48,1,05-Spray
+54,1,06-Flight
+60,1,07-Landed
+84,1,11-Hit
+90,1,11b-Porcelain
+96,1,12-Porcelain
+102,1,13-Exit
+108,1,14-Shards
+114,1,15-Landed
+120,1,16-Stats
+168,1,off-centre ray
+168,1,off-centre fracture origin
+175,1,off-centre ray
+175,1,off-centre fracture origin
+182,1,all frame files written
+182,1,budget nonnegative

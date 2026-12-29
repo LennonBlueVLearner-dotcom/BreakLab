@@ -1,0 +1,10 @@
+frame,pass,check
+18,1,no-renderer gameplay still works
+18,1,uses cooked collision geometry without render buffers
+18,1,never binds an original material on collision UVs
+19,1,persistent baked asset available without rendering
+19,1,baked exterior and UVs independent of RHI
+20,1,explicit non-mesh primitive
+20,1,bounds fallback report
+20,1,fallback cleanup
+20,1,budget nonnegative

@@ -1,0 +1,26 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.work/
+.vs/
+.vscode/
+*.sln
+*.slnx
+*.VC.db
+__pycache__/
+*.pyc
+Dist/
+Win64/
+
+# Local credentials and build artifacts
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+*.pfx
+*.log
+*.zip

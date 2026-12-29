@@ -1,0 +1,17 @@
+frame,pass,check
+22,1,2 selects vase
+22,1,viewport centre deprojection hits vase
+22,1,miss outside silhouette
+34,1,space shoots
+40,1,pause key
+45,1,step one pose
+55,1,slow resume
+60,1,R restores
+71,1,select glass and quality
+99,1,close-up hammer
+103,1,same hit replay
+114,1,rack simultaneous
+119,1,leaving rack restores budget
+123,1,F1 displays detail
+128,1,H clean view
+128,1,budget nonnegative

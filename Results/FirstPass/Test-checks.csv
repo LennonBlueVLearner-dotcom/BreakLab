@@ -1,0 +1,43 @@
+frame,pass,check
+18,1,starts intact
+18,1,no prop tick
+18,1,pane ray
+18,1,miss outside pane
+18,1,reject zero energy
+44,1,swing dispatch
+44,1,break once
+44,1,blocker gone
+44,1,balanced glass
+44,1,reserve pieces
+44,1,pause
+54,1,paused clock
+63,1,timed expiry
+63,1,cleared on expiry
+63,1,rearm restores body
+63,1,belly radius
+63,1,negative space beside neck
+63,1,point damage
+63,1,balanced vase
+63,1,early reset releases
+64,1,distance cull
+64,1,culled break still removes collision
+64,1,reduce tier
+64,1,economy skips accents
+64,1,reject visual only
+67,1,same-frame throttle
+67,1,four batches
+67,1,destroy releases
+68,1,translated rotated scaled
+68,1,radial damage
+69,1,optional accent layer
+69,1,blueprint direction and timing controls
+69,1,reset report
+70,1,damage gate
+70,1,author damage seed
+70,1,idempotent finish
+71,1,BP_BurstWindow
+71,1,blueprint strike
+71,1,BP_BurstVase
+71,1,blueprint strike
+71,1,blueprint teardown
+72,1,budget nonnegative

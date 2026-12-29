@@ -1,0 +1,134 @@
+{
+  "Glass": {
+    "phase": [
+      "ready",
+      "contact",
+      "spray",
+      "holdA",
+      "holdB",
+      "resume",
+      "land",
+      "clear"
+    ],
+    "seconds": [
+      0.0,
+      0.033333,
+      0.1,
+      0.15,
+      0.15,
+      0.4,
+      1.033333,
+      2.1
+    ],
+    "comparisons": [
+      {
+        "start": "ready",
+        "end": "contact",
+        "mae": 21.13087,
+        "fraction_over_10": 0.446195
+      },
+      {
+        "start": "contact",
+        "end": "spray",
+        "mae": 34.88395,
+        "fraction_over_10": 0.509185
+      },
+      {
+        "start": "spray",
+        "end": "holdA",
+        "mae": 29.40825,
+        "fraction_over_10": 0.407701
+      },
+      {
+        "start": "holdA",
+        "end": "holdB",
+        "mae": 0.12712,
+        "fraction_over_10": 0.000289
+      },
+      {
+        "start": "holdB",
+        "end": "resume",
+        "mae": 26.23755,
+        "fraction_over_10": 0.323902
+      },
+      {
+        "start": "resume",
+        "end": "land",
+        "mae": 10.88467,
+        "fraction_over_10": 0.127986
+      },
+      {
+        "start": "land",
+        "end": "clear",
+        "mae": 5.80984,
+        "fraction_over_10": 0.051549
+      }
+    ]
+  },
+  "Clay": {
+    "phase": [
+      "ready",
+      "contact",
+      "spray",
+      "holdA",
+      "holdB",
+      "resume",
+      "land",
+      "clear"
+    ],
+    "seconds": [
+      0.0,
+      0.033333,
+      0.1,
+      0.15,
+      0.15,
+      0.4,
+      1.033333,
+      2.1
+    ],
+    "comparisons": [
+      {
+        "start": "ready",
+        "end": "contact",
+        "mae": 16.1076,
+        "fraction_over_10": 0.227274
+      },
+      {
+        "start": "contact",
+        "end": "spray",
+        "mae": 36.14059,
+        "fraction_over_10": 0.425502
+      },
+      {
+        "start": "spray",
+        "end": "holdA",
+        "mae": 43.36942,
+        "fraction_over_10": 0.492658
+      },
+      {
+        "start": "holdA",
+        "end": "holdB",
+        "mae": 0.12402,
+        "fraction_over_10": 0.000245
+      },
+      {
+        "start": "holdB",
+        "end": "resume",
+        "mae": 54.38179,
+        "fraction_over_10": 0.556085
+      },
+      {
+        "start": "resume",
+        "end": "land",
+        "mae": 20.68214,
+        "fraction_over_10": 0.300855
+      },
+      {
+        "start": "land",
+        "end": "clear",
+        "mae": 7.10684,
+        "fraction_over_10": 0.068174
+      }
+    ]
+  }
+}

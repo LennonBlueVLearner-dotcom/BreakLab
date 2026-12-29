@@ -1,0 +1,23 @@
+{
+    "FileVersion": 3,
+    "Version": 200,
+    "VersionName": "2.0.0",
+    "FriendlyName": "Burst Lite",
+    "Description": "Attach to an actor to fracture its meshes. Five directional presets, material transfer, GPU motion and a per-world budget.",
+    "Category": "Effects",
+    "CanContainContent": true,
+    "EnabledByDefault": false,
+    "Plugins": [
+        {
+            "Name": "ProceduralMeshComponent",
+            "Enabled": true
+        }
+    ],
+    "Modules": [
+        {
+            "Name": "BurstLite",
+            "Type": "Runtime",
+            "LoadingPhase": "Default"
+        }
+    ]
+}

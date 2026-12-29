@@ -1,0 +1,30 @@
+frame,pass,check
+110,1,rack requested
+110,1,rack at limit
+257,1,rack cleanup
+350,1,rack requested
+350,1,rack at limit
+497,1,rack cleanup
+590,1,rack requested
+590,1,rack at limit
+737,1,rack cleanup
+830,1,rack requested
+830,1,rack at limit
+977,1,rack cleanup
+1070,1,rack requested
+1070,1,rack at limit
+1217,1,rack cleanup
+1310,1,rack requested
+1310,1,rack at limit
+1457,1,rack cleanup
+1550,1,rack requested
+1550,1,rack at limit
+1697,1,rack cleanup
+1790,1,rack requested
+1790,1,rack at limit
+1937,1,rack cleanup
+2030,1,rack requested
+2030,1,rack at limit
+2177,1,rack cleanup
+2178,1,write data
+2178,1,budget nonnegative

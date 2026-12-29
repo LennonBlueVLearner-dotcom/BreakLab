@@ -1,0 +1,77 @@
+frame,pass,check
+18,1,generic no component tick
+18,1,reuse component
+18,1,zero strength rejected
+18,1,sample is a static mesh
+18,1,explode a static mesh
+18,1,reads the visible triangles
+18,1,blast geometry
+18,1,source hidden and unblocked
+18,1,prevent duplicate explosion
+18,1,freeze GPU motion
+22,1,held pose
+22,1,source restored
+22,1,reservation restored
+22,1,snapshot authoring
+22,1,reads component bake
+22,1,source material preserved
+22,1,material path plays
+28,1,material path advances
+28,1,ignored mesh cannot create a fallback burst
+28,1,unknown tag safe
+28,1,below damage threshold
+28,1,weapon point damage and direction
+28,1,point damage hit
+28,1,point and generic events do not double spawn
+29,1,ring hole remains open
+29,1,ring surface pick
+29,1,simple collision preserves ring hole
+29,1,simple collision hits rim
+29,1,one-node hit derives trace direction
+29,1,ring partitions
+30,1,procedural mesh and generic damage
+30,1,cap and disable accents
+31,1,single part
+31,1,sibling stays intact
+31,1,ignore tag
+31,1,four part assembly
+31,1,one assembly reservation
+32,1,instanced static mesh hit
+32,1,instance mask preserves neighbours
+32,1,duplicate instance rejected
+32,1,independent second instance
+32,1,restore all instance hits
+32,1,instance restore
+33,1,dynamic mesh via one node
+33,1,low poly mesh gains cuts
+34,1,skeletal mesh actor
+35,1,non-mesh actor fallback
+35,1,null target rejected
+36,1,shared tier downgrade
+36,1,admission denial still removes collider
+36,1,distance skipped
+37,1,radial event
+37,1,debris survives source removal
+69,1,orphaned held effect auto expires
+70,1,plain actor blueprint has baked source
+70,1,mirrored nonuniform blueprint damage
+70,1,replacement avoids stale snapshot
+70,1,large bake fits budget at low tier
+71,1,hierarchical instance by item
+71,1,hierarchical instance rearmed
+72,1,spline-deformed mesh
+73,1,low tier procedural reduction
+73,1,effect-only settings preserve source
+73,1,generic tests release all pieces
+74,1,collision is opt in
+74,1,light touch and initial overlap ignored
+74,1,physics impulse trigger
+74,1,actor hit never fractures other actor
+74,1,glancing velocity ignored
+74,1,sweep speed trigger
+74,1,contact budget released
+75,1,simulate test button
+75,1,simulate restore button
+75,1,actual blocking sweep
+75,1,swept actor triggers at physical contact
+75,1,budget nonnegative

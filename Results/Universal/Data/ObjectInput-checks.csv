@@ -1,0 +1,17 @@
+frame,pass,check
+22,1,4 selects generic mode
+30,1,space explodes a normal actor
+35,1,pause a generic effect
+49,1,E Z M routing
+78,1,hammer and original material
+88,1,slow and hold
+93,1,step original material
+99,1,repeat same input
+108,1,reset object
+108,1,preset button
+108,1,object button
+108,1,appearance button
+112,1,surface click
+112,1,scrub selected hit
+117,1,no leaked batch on mode change
+117,1,budget nonnegative

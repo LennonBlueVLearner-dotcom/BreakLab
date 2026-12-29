@@ -1,0 +1,1923 @@
+frame,pass,check
+67,1,generic admitted
+91,1,fully generated
+91,1,correct geometry source
+104,1,generic admitted
+128,1,fully generated
+128,1,correct geometry source
+141,1,generic admitted
+165,1,fully generated
+165,1,correct geometry source
+178,1,generic admitted
+202,1,fully generated
+202,1,correct geometry source
+215,1,generic admitted
+239,1,fully generated
+239,1,correct geometry source
+289,1,generic admitted
+313,1,fully generated
+313,1,correct geometry source
+326,1,generic admitted
+350,1,fully generated
+350,1,correct geometry source
+363,1,generic admitted
+387,1,fully generated
+387,1,correct geometry source
+400,1,generic admitted
+424,1,fully generated
+424,1,correct geometry source
+437,1,generic admitted
+461,1,fully generated
+461,1,correct geometry source
+511,1,generic admitted
+535,1,fully generated
+535,1,correct geometry source
+548,1,generic admitted
+572,1,fully generated
+572,1,correct geometry source
+585,1,generic admitted
+609,1,fully generated
+609,1,correct geometry source
+622,1,generic admitted
+646,1,fully generated
+646,1,correct geometry source
+659,1,generic admitted
+683,1,fully generated
+683,1,correct geometry source
+733,1,generic admitted
+757,1,fully generated
+757,1,correct geometry source
+770,1,generic admitted
+794,1,fully generated
+794,1,correct geometry source
+807,1,generic admitted
+831,1,fully generated
+831,1,correct geometry source
+844,1,generic admitted
+868,1,fully generated
+868,1,correct geometry source
+881,1,generic admitted
+905,1,fully generated
+905,1,correct geometry source
+918,1,generic admitted
+942,1,fully generated
+942,1,correct geometry source
+955,1,generic admitted
+979,1,fully generated
+979,1,correct geometry source
+992,1,generic admitted
+1016,1,fully generated
+1016,1,correct geometry source
+1029,1,generic admitted
+1053,1,fully generated
+1053,1,correct geometry source
+1066,1,generic admitted
+1090,1,fully generated
+1090,1,correct geometry source
+1140,1,generic admitted
+1164,1,fully generated
+1164,1,correct geometry source
+1177,1,generic admitted
+1201,1,fully generated
+1201,1,correct geometry source
+1214,1,generic admitted
+1238,1,fully generated
+1238,1,correct geometry source
+1251,1,generic admitted
+1275,1,fully generated
+1275,1,correct geometry source
+1288,1,generic admitted
+1312,1,fully generated
+1312,1,correct geometry source
+1362,1,generic admitted
+1386,1,fully generated
+1386,1,correct geometry source
+1399,1,generic admitted
+1423,1,fully generated
+1423,1,correct geometry source
+1436,1,generic admitted
+1460,1,fully generated
+1460,1,correct geometry source
+1473,1,generic admitted
+1497,1,fully generated
+1497,1,correct geometry source
+1510,1,generic admitted
+1534,1,fully generated
+1534,1,correct geometry source
+1584,1,generic admitted
+1608,1,fully generated
+1608,1,correct geometry source
+1621,1,generic admitted
+1645,1,fully generated
+1645,1,correct geometry source
+1658,1,generic admitted
+1682,1,fully generated
+1682,1,correct geometry source
+1695,1,generic admitted
+1719,1,fully generated
+1719,1,correct geometry source
+1732,1,generic admitted
+1756,1,fully generated
+1756,1,correct geometry source
+1806,1,generic admitted
+1830,1,fully generated
+1830,1,correct geometry source
+1843,1,generic admitted
+1867,1,fully generated
+1867,1,correct geometry source
+1880,1,generic admitted
+1904,1,fully generated
+1904,1,correct geometry source
+1917,1,generic admitted
+1941,1,fully generated
+1941,1,correct geometry source
+1991,1,generic admitted
+2015,1,fully generated
+2015,1,correct geometry source
+2028,1,generic admitted
+2052,1,fully generated
+2052,1,correct geometry source
+2065,1,generic admitted
+2089,1,fully generated
+2089,1,correct geometry source
+2102,1,generic admitted
+2126,1,fully generated
+2126,1,correct geometry source
+2139,1,generic admitted
+2163,1,fully generated
+2163,1,correct geometry source
+2213,1,generic admitted
+2237,1,fully generated
+2237,1,correct geometry source
+2250,1,generic admitted
+2274,1,fully generated
+2274,1,correct geometry source
+2287,1,generic admitted
+2311,1,fully generated
+2311,1,correct geometry source
+2324,1,generic admitted
+2348,1,fully generated
+2348,1,correct geometry source
+2361,1,generic admitted
+2385,1,fully generated
+2385,1,correct geometry source
+2435,1,generic admitted
+2459,1,fully generated
+2459,1,correct geometry source
+2472,1,generic admitted
+2496,1,fully generated
+2496,1,correct geometry source
+2509,1,generic admitted
+2533,1,fully generated
+2533,1,correct geometry source
+2546,1,generic admitted
+2570,1,fully generated
+2570,1,correct geometry source
+2583,1,generic admitted
+2607,1,fully generated
+2607,1,correct geometry source
+2657,1,generic admitted
+2681,1,fully generated
+2681,1,correct geometry source
+2694,1,generic admitted
+2718,1,fully generated
+2718,1,correct geometry source
+2731,1,generic admitted
+2755,1,fully generated
+2755,1,correct geometry source
+2768,1,generic admitted
+2792,1,fully generated
+2792,1,correct geometry source
+2842,1,generic admitted
+2866,1,fully generated
+2866,1,correct geometry source
+2879,1,generic admitted
+2903,1,fully generated
+2903,1,correct geometry source
+2916,1,generic admitted
+2940,1,fully generated
+2940,1,correct geometry source
+2953,1,generic admitted
+2977,1,fully generated
+2977,1,correct geometry source
+2990,1,generic admitted
+3014,1,fully generated
+3014,1,correct geometry source
+3064,1,generic admitted
+3088,1,fully generated
+3088,1,correct geometry source
+3101,1,generic admitted
+3125,1,fully generated
+3125,1,correct geometry source
+3138,1,generic admitted
+3162,1,fully generated
+3162,1,correct geometry source
+3175,1,generic admitted
+3199,1,fully generated
+3199,1,correct geometry source
+3212,1,generic admitted
+3236,1,fully generated
+3236,1,correct geometry source
+3286,1,generic admitted
+3310,1,fully generated
+3310,1,correct geometry source
+3323,1,generic admitted
+3347,1,fully generated
+3347,1,correct geometry source
+3360,1,generic admitted
+3384,1,fully generated
+3384,1,correct geometry source
+3397,1,generic admitted
+3421,1,fully generated
+3421,1,correct geometry source
+3434,1,generic admitted
+3458,1,fully generated
+3458,1,correct geometry source
+3508,1,generic admitted
+3532,1,fully generated
+3532,1,correct geometry source
+3545,1,generic admitted
+3569,1,fully generated
+3569,1,correct geometry source
+3582,1,generic admitted
+3606,1,fully generated
+3606,1,correct geometry source
+3619,1,generic admitted
+3643,1,fully generated
+3643,1,correct geometry source
+3693,1,generic admitted
+3717,1,fully generated
+3717,1,correct geometry source
+3730,1,generic admitted
+3754,1,fully generated
+3754,1,correct geometry source
+3767,1,generic admitted
+3791,1,fully generated
+3791,1,correct geometry source
+3804,1,generic admitted
+3828,1,fully generated
+3828,1,correct geometry source
+3841,1,generic admitted
+3865,1,fully generated
+3865,1,correct geometry source
+3915,1,generic admitted
+3939,1,fully generated
+3939,1,correct geometry source
+3952,1,generic admitted
+3976,1,fully generated
+3976,1,correct geometry source
+3989,1,generic admitted
+4013,1,fully generated
+4013,1,correct geometry source
+4026,1,generic admitted
+4050,1,fully generated
+4050,1,correct geometry source
+4063,1,generic admitted
+4087,1,fully generated
+4087,1,correct geometry source
+4137,1,generic admitted
+4161,1,fully generated
+4161,1,correct geometry source
+4174,1,generic admitted
+4198,1,fully generated
+4198,1,correct geometry source
+4211,1,generic admitted
+4235,1,fully generated
+4235,1,correct geometry source
+4248,1,generic admitted
+4272,1,fully generated
+4272,1,correct geometry source
+4285,1,generic admitted
+4309,1,fully generated
+4309,1,correct geometry source
+4359,1,generic admitted
+4383,1,fully generated
+4383,1,correct geometry source
+4396,1,generic admitted
+4420,1,fully generated
+4420,1,correct geometry source
+4433,1,generic admitted
+4457,1,fully generated
+4457,1,correct geometry source
+4470,1,generic admitted
+4494,1,fully generated
+4494,1,correct geometry source
+4544,1,generic admitted
+4568,1,fully generated
+4568,1,correct geometry source
+4581,1,generic admitted
+4605,1,fully generated
+4605,1,correct geometry source
+4618,1,generic admitted
+4642,1,fully generated
+4642,1,correct geometry source
+4655,1,generic admitted
+4679,1,fully generated
+4679,1,correct geometry source
+4692,1,generic admitted
+4716,1,fully generated
+4716,1,correct geometry source
+4766,1,generic admitted
+4790,1,fully generated
+4790,1,correct geometry source
+4803,1,generic admitted
+4827,1,fully generated
+4827,1,correct geometry source
+4840,1,generic admitted
+4864,1,fully generated
+4864,1,correct geometry source
+4877,1,generic admitted
+4901,1,fully generated
+4901,1,correct geometry source
+4914,1,generic admitted
+4938,1,fully generated
+4938,1,correct geometry source
+4988,1,generic admitted
+5012,1,fully generated
+5012,1,correct geometry source
+5025,1,generic admitted
+5049,1,fully generated
+5049,1,correct geometry source
+5062,1,generic admitted
+5086,1,fully generated
+5086,1,correct geometry source
+5099,1,generic admitted
+5123,1,fully generated
+5123,1,correct geometry source
+5136,1,generic admitted
+5160,1,fully generated
+5160,1,correct geometry source
+5210,1,generic admitted
+5234,1,fully generated
+5234,1,correct geometry source
+5247,1,generic admitted
+5271,1,fully generated
+5271,1,correct geometry source
+5284,1,generic admitted
+5308,1,fully generated
+5308,1,correct geometry source
+5321,1,generic admitted
+5345,1,fully generated
+5345,1,correct geometry source
+5395,1,generic admitted
+5419,1,fully generated
+5419,1,correct geometry source
+5432,1,generic admitted
+5456,1,fully generated
+5456,1,correct geometry source
+5469,1,generic admitted
+5493,1,fully generated
+5493,1,correct geometry source
+5506,1,generic admitted
+5530,1,fully generated
+5530,1,correct geometry source
+5543,1,generic admitted
+5567,1,fully generated
+5567,1,correct geometry source
+5617,1,generic admitted
+5641,1,fully generated
+5641,1,correct geometry source
+5654,1,generic admitted
+5678,1,fully generated
+5678,1,correct geometry source
+5691,1,generic admitted
+5715,1,fully generated
+5715,1,correct geometry source
+5728,1,generic admitted
+5752,1,fully generated
+5752,1,correct geometry source
+5765,1,generic admitted
+5789,1,fully generated
+5789,1,correct geometry source
+5839,1,generic admitted
+5863,1,fully generated
+5863,1,correct geometry source
+5876,1,generic admitted
+5900,1,fully generated
+5900,1,correct geometry source
+5913,1,generic admitted
+5937,1,fully generated
+5937,1,correct geometry source
+5950,1,generic admitted
+5974,1,fully generated
+5974,1,correct geometry source
+5987,1,generic admitted
+6011,1,fully generated
+6011,1,correct geometry source
+6061,1,generic admitted
+6085,1,fully generated
+6085,1,correct geometry source
+6098,1,generic admitted
+6122,1,fully generated
+6122,1,correct geometry source
+6135,1,generic admitted
+6159,1,fully generated
+6159,1,correct geometry source
+6172,1,generic admitted
+6196,1,fully generated
+6196,1,correct geometry source
+6209,1,generic admitted
+6233,1,fully generated
+6233,1,correct geometry source
+6246,1,generic admitted
+6270,1,fully generated
+6270,1,correct geometry source
+6283,1,generic admitted
+6307,1,fully generated
+6307,1,correct geometry source
+6320,1,generic admitted
+6344,1,fully generated
+6344,1,correct geometry source
+6357,1,generic admitted
+6381,1,fully generated
+6381,1,correct geometry source
+6394,1,generic admitted
+6418,1,fully generated
+6418,1,correct geometry source
+6468,1,generic admitted
+6492,1,fully generated
+6492,1,correct geometry source
+6505,1,generic admitted
+6529,1,fully generated
+6529,1,correct geometry source
+6542,1,generic admitted
+6566,1,fully generated
+6566,1,correct geometry source
+6579,1,generic admitted
+6603,1,fully generated
+6603,1,correct geometry source
+6616,1,generic admitted
+6640,1,fully generated
+6640,1,correct geometry source
+6690,1,generic admitted
+6714,1,fully generated
+6714,1,correct geometry source
+6727,1,generic admitted
+6751,1,fully generated
+6751,1,correct geometry source
+6764,1,generic admitted
+6788,1,fully generated
+6788,1,correct geometry source
+6801,1,generic admitted
+6825,1,fully generated
+6825,1,correct geometry source
+6838,1,generic admitted
+6862,1,fully generated
+6862,1,correct geometry source
+6912,1,generic admitted
+6936,1,fully generated
+6936,1,correct geometry source
+6949,1,generic admitted
+6973,1,fully generated
+6973,1,correct geometry source
+6986,1,generic admitted
+7010,1,fully generated
+7010,1,correct geometry source
+7023,1,generic admitted
+7047,1,fully generated
+7047,1,correct geometry source
+7060,1,generic admitted
+7084,1,fully generated
+7084,1,correct geometry source
+7134,1,generic admitted
+7158,1,fully generated
+7158,1,correct geometry source
+7171,1,generic admitted
+7195,1,fully generated
+7195,1,correct geometry source
+7208,1,generic admitted
+7232,1,fully generated
+7232,1,correct geometry source
+7245,1,generic admitted
+7269,1,fully generated
+7269,1,correct geometry source
+7319,1,generic admitted
+7343,1,fully generated
+7343,1,correct geometry source
+7356,1,generic admitted
+7380,1,fully generated
+7380,1,correct geometry source
+7393,1,generic admitted
+7417,1,fully generated
+7417,1,correct geometry source
+7430,1,generic admitted
+7454,1,fully generated
+7454,1,correct geometry source
+7467,1,generic admitted
+7491,1,fully generated
+7491,1,correct geometry source
+7541,1,generic admitted
+7565,1,fully generated
+7565,1,correct geometry source
+7578,1,generic admitted
+7602,1,fully generated
+7602,1,correct geometry source
+7615,1,generic admitted
+7639,1,fully generated
+7639,1,correct geometry source
+7652,1,generic admitted
+7676,1,fully generated
+7676,1,correct geometry source
+7689,1,generic admitted
+7713,1,fully generated
+7713,1,correct geometry source
+7763,1,generic admitted
+7787,1,fully generated
+7787,1,correct geometry source
+7800,1,generic admitted
+7824,1,fully generated
+7824,1,correct geometry source
+7837,1,generic admitted
+7861,1,fully generated
+7861,1,correct geometry source
+7874,1,generic admitted
+7898,1,fully generated
+7898,1,correct geometry source
+7911,1,generic admitted
+7935,1,fully generated
+7935,1,correct geometry source
+7985,1,generic admitted
+8009,1,fully generated
+8009,1,correct geometry source
+8022,1,generic admitted
+8046,1,fully generated
+8046,1,correct geometry source
+8059,1,generic admitted
+8083,1,fully generated
+8083,1,correct geometry source
+8096,1,generic admitted
+8120,1,fully generated
+8120,1,correct geometry source
+8170,1,generic admitted
+8194,1,fully generated
+8194,1,correct geometry source
+8207,1,generic admitted
+8231,1,fully generated
+8231,1,correct geometry source
+8244,1,generic admitted
+8268,1,fully generated
+8268,1,correct geometry source
+8281,1,generic admitted
+8305,1,fully generated
+8305,1,correct geometry source
+8318,1,generic admitted
+8342,1,fully generated
+8342,1,correct geometry source
+8392,1,generic admitted
+8416,1,fully generated
+8416,1,correct geometry source
+8429,1,generic admitted
+8453,1,fully generated
+8453,1,correct geometry source
+8466,1,generic admitted
+8490,1,fully generated
+8490,1,correct geometry source
+8503,1,generic admitted
+8527,1,fully generated
+8527,1,correct geometry source
+8540,1,generic admitted
+8564,1,fully generated
+8564,1,correct geometry source
+8614,1,generic admitted
+8638,1,fully generated
+8638,1,correct geometry source
+8651,1,generic admitted
+8675,1,fully generated
+8675,1,correct geometry source
+8688,1,generic admitted
+8712,1,fully generated
+8712,1,correct geometry source
+8725,1,generic admitted
+8749,1,fully generated
+8749,1,correct geometry source
+8762,1,generic admitted
+8786,1,fully generated
+8786,1,correct geometry source
+8836,1,generic admitted
+8860,1,fully generated
+8860,1,correct geometry source
+8873,1,generic admitted
+8897,1,fully generated
+8897,1,correct geometry source
+8910,1,generic admitted
+8934,1,fully generated
+8934,1,correct geometry source
+8947,1,generic admitted
+8971,1,fully generated
+8971,1,correct geometry source
+9021,1,generic admitted
+9045,1,fully generated
+9045,1,correct geometry source
+9058,1,generic admitted
+9082,1,fully generated
+9082,1,correct geometry source
+9095,1,generic admitted
+9119,1,fully generated
+9119,1,correct geometry source
+9132,1,generic admitted
+9156,1,fully generated
+9156,1,correct geometry source
+9169,1,generic admitted
+9193,1,fully generated
+9193,1,correct geometry source
+9243,1,generic admitted
+9267,1,fully generated
+9267,1,correct geometry source
+9280,1,generic admitted
+9304,1,fully generated
+9304,1,correct geometry source
+9317,1,generic admitted
+9341,1,fully generated
+9341,1,correct geometry source
+9354,1,generic admitted
+9378,1,fully generated
+9378,1,correct geometry source
+9391,1,generic admitted
+9415,1,fully generated
+9415,1,correct geometry source
+9465,1,generic admitted
+9489,1,fully generated
+9489,1,correct geometry source
+9502,1,generic admitted
+9526,1,fully generated
+9526,1,correct geometry source
+9539,1,generic admitted
+9563,1,fully generated
+9563,1,correct geometry source
+9576,1,generic admitted
+9600,1,fully generated
+9600,1,correct geometry source
+9613,1,generic admitted
+9637,1,fully generated
+9637,1,correct geometry source
+9687,1,generic admitted
+9711,1,fully generated
+9711,1,correct geometry source
+9724,1,generic admitted
+9748,1,fully generated
+9748,1,correct geometry source
+9761,1,generic admitted
+9785,1,fully generated
+9785,1,correct geometry source
+9798,1,generic admitted
+9822,1,fully generated
+9822,1,correct geometry source
+9872,1,generic admitted
+9896,1,fully generated
+9896,1,correct geometry source
+9909,1,generic admitted
+9933,1,fully generated
+9933,1,correct geometry source
+9946,1,generic admitted
+9970,1,fully generated
+9970,1,correct geometry source
+9983,1,generic admitted
+10007,1,fully generated
+10007,1,correct geometry source
+10020,1,generic admitted
+10044,1,fully generated
+10044,1,correct geometry source
+10094,1,generic admitted
+10118,1,fully generated
+10118,1,correct geometry source
+10131,1,generic admitted
+10155,1,fully generated
+10155,1,correct geometry source
+10168,1,generic admitted
+10192,1,fully generated
+10192,1,correct geometry source
+10205,1,generic admitted
+10229,1,fully generated
+10229,1,correct geometry source
+10242,1,generic admitted
+10266,1,fully generated
+10266,1,correct geometry source
+10316,1,generic admitted
+10340,1,fully generated
+10340,1,correct geometry source
+10353,1,generic admitted
+10377,1,fully generated
+10377,1,correct geometry source
+10390,1,generic admitted
+10414,1,fully generated
+10414,1,correct geometry source
+10427,1,generic admitted
+10451,1,fully generated
+10451,1,correct geometry source
+10464,1,generic admitted
+10488,1,fully generated
+10488,1,correct geometry source
+10538,1,generic admitted
+10562,1,fully generated
+10562,1,correct geometry source
+10575,1,generic admitted
+10599,1,fully generated
+10599,1,correct geometry source
+10612,1,generic admitted
+10636,1,fully generated
+10636,1,correct geometry source
+10649,1,generic admitted
+10673,1,fully generated
+10673,1,correct geometry source
+10723,1,generic admitted
+10747,1,fully generated
+10747,1,correct geometry source
+10760,1,generic admitted
+10784,1,fully generated
+10784,1,correct geometry source
+10797,1,generic admitted
+10821,1,fully generated
+10821,1,correct geometry source
+10834,1,generic admitted
+10858,1,fully generated
+10858,1,correct geometry source
+10871,1,generic admitted
+10895,1,fully generated
+10895,1,correct geometry source
+10945,1,generic admitted
+10969,1,fully generated
+10969,1,correct geometry source
+10982,1,generic admitted
+11006,1,fully generated
+11006,1,correct geometry source
+11019,1,generic admitted
+11043,1,fully generated
+11043,1,correct geometry source
+11056,1,generic admitted
+11080,1,fully generated
+11080,1,correct geometry source
+11093,1,generic admitted
+11117,1,fully generated
+11117,1,correct geometry source
+11167,1,generic admitted
+11191,1,fully generated
+11191,1,correct geometry source
+11204,1,generic admitted
+11228,1,fully generated
+11228,1,correct geometry source
+11241,1,generic admitted
+11265,1,fully generated
+11265,1,correct geometry source
+11278,1,generic admitted
+11302,1,fully generated
+11302,1,correct geometry source
+11315,1,generic admitted
+11339,1,fully generated
+11339,1,correct geometry source
+11389,1,generic admitted
+11413,1,fully generated
+11413,1,correct geometry source
+11426,1,generic admitted
+11450,1,fully generated
+11450,1,correct geometry source
+11463,1,generic admitted
+11487,1,fully generated
+11487,1,correct geometry source
+11500,1,generic admitted
+11524,1,fully generated
+11524,1,correct geometry source
+11537,1,generic admitted
+11561,1,fully generated
+11561,1,correct geometry source
+11574,1,generic admitted
+11598,1,fully generated
+11598,1,correct geometry source
+11611,1,generic admitted
+11635,1,fully generated
+11635,1,correct geometry source
+11648,1,generic admitted
+11672,1,fully generated
+11672,1,correct geometry source
+11685,1,generic admitted
+11709,1,fully generated
+11709,1,correct geometry source
+11722,1,generic admitted
+11746,1,fully generated
+11746,1,correct geometry source
+11796,1,generic admitted
+11820,1,fully generated
+11820,1,correct geometry source
+11833,1,generic admitted
+11857,1,fully generated
+11857,1,correct geometry source
+11870,1,generic admitted
+11894,1,fully generated
+11894,1,correct geometry source
+11907,1,generic admitted
+11931,1,fully generated
+11931,1,correct geometry source
+11944,1,generic admitted
+11968,1,fully generated
+11968,1,correct geometry source
+12018,1,generic admitted
+12042,1,fully generated
+12042,1,correct geometry source
+12055,1,generic admitted
+12079,1,fully generated
+12079,1,correct geometry source
+12092,1,generic admitted
+12116,1,fully generated
+12116,1,correct geometry source
+12129,1,generic admitted
+12153,1,fully generated
+12153,1,correct geometry source
+12166,1,generic admitted
+12190,1,fully generated
+12190,1,correct geometry source
+12240,1,generic admitted
+12264,1,fully generated
+12264,1,correct geometry source
+12277,1,generic admitted
+12301,1,fully generated
+12301,1,correct geometry source
+12314,1,generic admitted
+12338,1,fully generated
+12338,1,correct geometry source
+12351,1,generic admitted
+12375,1,fully generated
+12375,1,correct geometry source
+12388,1,generic admitted
+12412,1,fully generated
+12412,1,correct geometry source
+12462,1,generic admitted
+12486,1,fully generated
+12486,1,correct geometry source
+12499,1,generic admitted
+12523,1,fully generated
+12523,1,correct geometry source
+12536,1,generic admitted
+12560,1,fully generated
+12560,1,correct geometry source
+12573,1,generic admitted
+12597,1,fully generated
+12597,1,correct geometry source
+12647,1,generic admitted
+12671,1,fully generated
+12671,1,correct geometry source
+12684,1,generic admitted
+12708,1,fully generated
+12708,1,correct geometry source
+12721,1,generic admitted
+12745,1,fully generated
+12745,1,correct geometry source
+12758,1,generic admitted
+12782,1,fully generated
+12782,1,correct geometry source
+12795,1,generic admitted
+12819,1,fully generated
+12819,1,correct geometry source
+12869,1,generic admitted
+12893,1,fully generated
+12893,1,correct geometry source
+12906,1,generic admitted
+12930,1,fully generated
+12930,1,correct geometry source
+12943,1,generic admitted
+12967,1,fully generated
+12967,1,correct geometry source
+12980,1,generic admitted
+13004,1,fully generated
+13004,1,correct geometry source
+13017,1,generic admitted
+13041,1,fully generated
+13041,1,correct geometry source
+13091,1,generic admitted
+13115,1,fully generated
+13115,1,correct geometry source
+13128,1,generic admitted
+13152,1,fully generated
+13152,1,correct geometry source
+13165,1,generic admitted
+13189,1,fully generated
+13189,1,correct geometry source
+13202,1,generic admitted
+13226,1,fully generated
+13226,1,correct geometry source
+13239,1,generic admitted
+13263,1,fully generated
+13263,1,correct geometry source
+13313,1,generic admitted
+13337,1,fully generated
+13337,1,correct geometry source
+13350,1,generic admitted
+13374,1,fully generated
+13374,1,correct geometry source
+13387,1,generic admitted
+13411,1,fully generated
+13411,1,correct geometry source
+13424,1,generic admitted
+13448,1,fully generated
+13448,1,correct geometry source
+13498,1,generic admitted
+13522,1,fully generated
+13522,1,correct geometry source
+13535,1,generic admitted
+13559,1,fully generated
+13559,1,correct geometry source
+13572,1,generic admitted
+13596,1,fully generated
+13596,1,correct geometry source
+13609,1,generic admitted
+13633,1,fully generated
+13633,1,correct geometry source
+13646,1,generic admitted
+13670,1,fully generated
+13670,1,correct geometry source
+13720,1,generic admitted
+13744,1,fully generated
+13744,1,correct geometry source
+13757,1,generic admitted
+13781,1,fully generated
+13781,1,correct geometry source
+13794,1,generic admitted
+13818,1,fully generated
+13818,1,correct geometry source
+13831,1,generic admitted
+13855,1,fully generated
+13855,1,correct geometry source
+13868,1,generic admitted
+13892,1,fully generated
+13892,1,correct geometry source
+13942,1,generic admitted
+13966,1,fully generated
+13966,1,correct geometry source
+13979,1,generic admitted
+14003,1,fully generated
+14003,1,correct geometry source
+14016,1,generic admitted
+14040,1,fully generated
+14040,1,correct geometry source
+14053,1,generic admitted
+14077,1,fully generated
+14077,1,correct geometry source
+14090,1,generic admitted
+14114,1,fully generated
+14114,1,correct geometry source
+14164,1,generic admitted
+14188,1,fully generated
+14188,1,correct geometry source
+14201,1,generic admitted
+14225,1,fully generated
+14225,1,correct geometry source
+14238,1,generic admitted
+14262,1,fully generated
+14262,1,correct geometry source
+14275,1,generic admitted
+14299,1,fully generated
+14299,1,correct geometry source
+14349,1,generic admitted
+14373,1,fully generated
+14373,1,correct geometry source
+14386,1,generic admitted
+14410,1,fully generated
+14410,1,correct geometry source
+14423,1,generic admitted
+14447,1,fully generated
+14447,1,correct geometry source
+14460,1,generic admitted
+14484,1,fully generated
+14484,1,correct geometry source
+14497,1,generic admitted
+14521,1,fully generated
+14521,1,correct geometry source
+14571,1,generic admitted
+14595,1,fully generated
+14595,1,correct geometry source
+14608,1,generic admitted
+14632,1,fully generated
+14632,1,correct geometry source
+14645,1,generic admitted
+14669,1,fully generated
+14669,1,correct geometry source
+14682,1,generic admitted
+14706,1,fully generated
+14706,1,correct geometry source
+14719,1,generic admitted
+14743,1,fully generated
+14743,1,correct geometry source
+14793,1,generic admitted
+14817,1,fully generated
+14817,1,correct geometry source
+14830,1,generic admitted
+14854,1,fully generated
+14854,1,correct geometry source
+14867,1,generic admitted
+14891,1,fully generated
+14891,1,correct geometry source
+14904,1,generic admitted
+14928,1,fully generated
+14928,1,correct geometry source
+14941,1,generic admitted
+14965,1,fully generated
+14965,1,correct geometry source
+15015,1,generic admitted
+15039,1,fully generated
+15039,1,correct geometry source
+15052,1,generic admitted
+15076,1,fully generated
+15076,1,correct geometry source
+15089,1,generic admitted
+15113,1,fully generated
+15113,1,correct geometry source
+15126,1,generic admitted
+15150,1,fully generated
+15150,1,correct geometry source
+15200,1,generic admitted
+15224,1,fully generated
+15224,1,correct geometry source
+15237,1,generic admitted
+15261,1,fully generated
+15261,1,correct geometry source
+15274,1,generic admitted
+15298,1,fully generated
+15298,1,correct geometry source
+15311,1,generic admitted
+15335,1,fully generated
+15335,1,correct geometry source
+15348,1,generic admitted
+15372,1,fully generated
+15372,1,correct geometry source
+15422,1,generic admitted
+15446,1,fully generated
+15446,1,correct geometry source
+15459,1,generic admitted
+15483,1,fully generated
+15483,1,correct geometry source
+15496,1,generic admitted
+15520,1,fully generated
+15520,1,correct geometry source
+15533,1,generic admitted
+15557,1,fully generated
+15557,1,correct geometry source
+15570,1,generic admitted
+15594,1,fully generated
+15594,1,correct geometry source
+15644,1,generic admitted
+15668,1,fully generated
+15668,1,correct geometry source
+15681,1,generic admitted
+15705,1,fully generated
+15705,1,correct geometry source
+15718,1,generic admitted
+15742,1,fully generated
+15742,1,correct geometry source
+15755,1,generic admitted
+15779,1,fully generated
+15779,1,correct geometry source
+15792,1,generic admitted
+15816,1,fully generated
+15816,1,correct geometry source
+15866,1,generic admitted
+15890,1,fully generated
+15890,1,correct geometry source
+15903,1,generic admitted
+15927,1,fully generated
+15927,1,correct geometry source
+15940,1,generic admitted
+15964,1,fully generated
+15964,1,correct geometry source
+15977,1,generic admitted
+16001,1,fully generated
+16001,1,correct geometry source
+16051,1,generic admitted
+16075,1,fully generated
+16075,1,correct geometry source
+16088,1,generic admitted
+16112,1,fully generated
+16112,1,correct geometry source
+16125,1,generic admitted
+16149,1,fully generated
+16149,1,correct geometry source
+16162,1,generic admitted
+16186,1,fully generated
+16186,1,correct geometry source
+16199,1,generic admitted
+16223,1,fully generated
+16223,1,correct geometry source
+16273,1,generic admitted
+16297,1,fully generated
+16297,1,correct geometry source
+16310,1,generic admitted
+16334,1,fully generated
+16334,1,correct geometry source
+16347,1,generic admitted
+16371,1,fully generated
+16371,1,correct geometry source
+16384,1,generic admitted
+16408,1,fully generated
+16408,1,correct geometry source
+16421,1,generic admitted
+16445,1,fully generated
+16445,1,correct geometry source
+16495,1,generic admitted
+16519,1,fully generated
+16519,1,correct geometry source
+16532,1,generic admitted
+16556,1,fully generated
+16556,1,correct geometry source
+16569,1,generic admitted
+16593,1,fully generated
+16593,1,correct geometry source
+16606,1,generic admitted
+16630,1,fully generated
+16630,1,correct geometry source
+16643,1,generic admitted
+16667,1,fully generated
+16667,1,correct geometry source
+16717,1,generic admitted
+16741,1,fully generated
+16741,1,correct geometry source
+16754,1,generic admitted
+16778,1,fully generated
+16778,1,correct geometry source
+16791,1,generic admitted
+16815,1,fully generated
+16815,1,correct geometry source
+16828,1,generic admitted
+16852,1,fully generated
+16852,1,correct geometry source
+16865,1,generic admitted
+16889,1,fully generated
+16889,1,correct geometry source
+16902,1,generic admitted
+16926,1,fully generated
+16926,1,correct geometry source
+16939,1,generic admitted
+16963,1,fully generated
+16963,1,correct geometry source
+16976,1,generic admitted
+17000,1,fully generated
+17000,1,correct geometry source
+17013,1,generic admitted
+17037,1,fully generated
+17037,1,correct geometry source
+17050,1,generic admitted
+17074,1,fully generated
+17074,1,correct geometry source
+17124,1,generic admitted
+17148,1,fully generated
+17148,1,correct geometry source
+17161,1,generic admitted
+17185,1,fully generated
+17185,1,correct geometry source
+17198,1,generic admitted
+17222,1,fully generated
+17222,1,correct geometry source
+17235,1,generic admitted
+17259,1,fully generated
+17259,1,correct geometry source
+17272,1,generic admitted
+17296,1,fully generated
+17296,1,correct geometry source
+17346,1,generic admitted
+17370,1,fully generated
+17370,1,correct geometry source
+17383,1,generic admitted
+17407,1,fully generated
+17407,1,correct geometry source
+17420,1,generic admitted
+17444,1,fully generated
+17444,1,correct geometry source
+17457,1,generic admitted
+17481,1,fully generated
+17481,1,correct geometry source
+17494,1,generic admitted
+17518,1,fully generated
+17518,1,correct geometry source
+17568,1,generic admitted
+17592,1,fully generated
+17592,1,correct geometry source
+17605,1,generic admitted
+17629,1,fully generated
+17629,1,correct geometry source
+17642,1,generic admitted
+17666,1,fully generated
+17666,1,correct geometry source
+17679,1,generic admitted
+17703,1,fully generated
+17703,1,correct geometry source
+17716,1,generic admitted
+17740,1,fully generated
+17740,1,correct geometry source
+17790,1,generic admitted
+17814,1,fully generated
+17814,1,correct geometry source
+17827,1,generic admitted
+17851,1,fully generated
+17851,1,correct geometry source
+17864,1,generic admitted
+17888,1,fully generated
+17888,1,correct geometry source
+17901,1,generic admitted
+17925,1,fully generated
+17925,1,correct geometry source
+17975,1,generic admitted
+17999,1,fully generated
+17999,1,correct geometry source
+18012,1,generic admitted
+18036,1,fully generated
+18036,1,correct geometry source
+18049,1,generic admitted
+18073,1,fully generated
+18073,1,correct geometry source
+18086,1,generic admitted
+18110,1,fully generated
+18110,1,correct geometry source
+18123,1,generic admitted
+18147,1,fully generated
+18147,1,correct geometry source
+18197,1,generic admitted
+18221,1,fully generated
+18221,1,correct geometry source
+18234,1,generic admitted
+18258,1,fully generated
+18258,1,correct geometry source
+18271,1,generic admitted
+18295,1,fully generated
+18295,1,correct geometry source
+18308,1,generic admitted
+18332,1,fully generated
+18332,1,correct geometry source
+18345,1,generic admitted
+18369,1,fully generated
+18369,1,correct geometry source
+18419,1,generic admitted
+18443,1,fully generated
+18443,1,correct geometry source
+18456,1,generic admitted
+18480,1,fully generated
+18480,1,correct geometry source
+18493,1,generic admitted
+18517,1,fully generated
+18517,1,correct geometry source
+18530,1,generic admitted
+18554,1,fully generated
+18554,1,correct geometry source
+18567,1,generic admitted
+18591,1,fully generated
+18591,1,correct geometry source
+18641,1,generic admitted
+18665,1,fully generated
+18665,1,correct geometry source
+18678,1,generic admitted
+18702,1,fully generated
+18702,1,correct geometry source
+18715,1,generic admitted
+18739,1,fully generated
+18739,1,correct geometry source
+18752,1,generic admitted
+18776,1,fully generated
+18776,1,correct geometry source
+18826,1,generic admitted
+18850,1,fully generated
+18850,1,correct geometry source
+18863,1,generic admitted
+18887,1,fully generated
+18887,1,correct geometry source
+18900,1,generic admitted
+18924,1,fully generated
+18924,1,correct geometry source
+18937,1,generic admitted
+18961,1,fully generated
+18961,1,correct geometry source
+18974,1,generic admitted
+18998,1,fully generated
+18998,1,correct geometry source
+19048,1,generic admitted
+19072,1,fully generated
+19072,1,correct geometry source
+19085,1,generic admitted
+19109,1,fully generated
+19109,1,correct geometry source
+19122,1,generic admitted
+19146,1,fully generated
+19146,1,correct geometry source
+19159,1,generic admitted
+19183,1,fully generated
+19183,1,correct geometry source
+19196,1,generic admitted
+19220,1,fully generated
+19220,1,correct geometry source
+19270,1,generic admitted
+19294,1,fully generated
+19294,1,correct geometry source
+19307,1,generic admitted
+19331,1,fully generated
+19331,1,correct geometry source
+19344,1,generic admitted
+19368,1,fully generated
+19368,1,correct geometry source
+19381,1,generic admitted
+19405,1,fully generated
+19405,1,correct geometry source
+19418,1,generic admitted
+19442,1,fully generated
+19442,1,correct geometry source
+19492,1,generic admitted
+19516,1,fully generated
+19516,1,correct geometry source
+19529,1,generic admitted
+19553,1,fully generated
+19553,1,correct geometry source
+19566,1,generic admitted
+19590,1,fully generated
+19590,1,correct geometry source
+19603,1,generic admitted
+19627,1,fully generated
+19627,1,correct geometry source
+19677,1,generic admitted
+19701,1,fully generated
+19701,1,correct geometry source
+19714,1,generic admitted
+19738,1,fully generated
+19738,1,correct geometry source
+19751,1,generic admitted
+19775,1,fully generated
+19775,1,correct geometry source
+19788,1,generic admitted
+19812,1,fully generated
+19812,1,correct geometry source
+19825,1,generic admitted
+19849,1,fully generated
+19849,1,correct geometry source
+19899,1,generic admitted
+19923,1,fully generated
+19923,1,correct geometry source
+19936,1,generic admitted
+19960,1,fully generated
+19960,1,correct geometry source
+19973,1,generic admitted
+19997,1,fully generated
+19997,1,correct geometry source
+20010,1,generic admitted
+20034,1,fully generated
+20034,1,correct geometry source
+20047,1,generic admitted
+20071,1,fully generated
+20071,1,correct geometry source
+20121,1,generic admitted
+20145,1,fully generated
+20145,1,correct geometry source
+20158,1,generic admitted
+20182,1,fully generated
+20182,1,correct geometry source
+20195,1,generic admitted
+20219,1,fully generated
+20219,1,correct geometry source
+20232,1,generic admitted
+20256,1,fully generated
+20256,1,correct geometry source
+20269,1,generic admitted
+20293,1,fully generated
+20293,1,correct geometry source
+20343,1,generic admitted
+20367,1,fully generated
+20367,1,correct geometry source
+20380,1,generic admitted
+20404,1,fully generated
+20404,1,correct geometry source
+20417,1,generic admitted
+20441,1,fully generated
+20441,1,correct geometry source
+20454,1,generic admitted
+20478,1,fully generated
+20478,1,correct geometry source
+20528,1,generic admitted
+20552,1,fully generated
+20552,1,correct geometry source
+20565,1,generic admitted
+20589,1,fully generated
+20589,1,correct geometry source
+20602,1,generic admitted
+20626,1,fully generated
+20626,1,correct geometry source
+20639,1,generic admitted
+20663,1,fully generated
+20663,1,correct geometry source
+20676,1,generic admitted
+20700,1,fully generated
+20700,1,correct geometry source
+20750,1,generic admitted
+20774,1,fully generated
+20774,1,correct geometry source
+20787,1,generic admitted
+20811,1,fully generated
+20811,1,correct geometry source
+20824,1,generic admitted
+20848,1,fully generated
+20848,1,correct geometry source
+20861,1,generic admitted
+20885,1,fully generated
+20885,1,correct geometry source
+20898,1,generic admitted
+20922,1,fully generated
+20922,1,correct geometry source
+20972,1,generic admitted
+20996,1,fully generated
+20996,1,correct geometry source
+21009,1,generic admitted
+21033,1,fully generated
+21033,1,correct geometry source
+21046,1,generic admitted
+21070,1,fully generated
+21070,1,correct geometry source
+21083,1,generic admitted
+21107,1,fully generated
+21107,1,correct geometry source
+21120,1,generic admitted
+21144,1,fully generated
+21144,1,correct geometry source
+21194,1,generic admitted
+21218,1,fully generated
+21218,1,correct geometry source
+21231,1,generic admitted
+21255,1,fully generated
+21255,1,correct geometry source
+21268,1,generic admitted
+21292,1,fully generated
+21292,1,correct geometry source
+21305,1,generic admitted
+21329,1,fully generated
+21329,1,correct geometry source
+21379,1,generic admitted
+21403,1,fully generated
+21403,1,correct geometry source
+21416,1,generic admitted
+21440,1,fully generated
+21440,1,correct geometry source
+21453,1,generic admitted
+21477,1,fully generated
+21477,1,correct geometry source
+21490,1,generic admitted
+21514,1,fully generated
+21514,1,correct geometry source
+21527,1,generic admitted
+21551,1,fully generated
+21551,1,correct geometry source
+21601,1,generic admitted
+21625,1,fully generated
+21625,1,correct geometry source
+21638,1,generic admitted
+21662,1,fully generated
+21662,1,correct geometry source
+21675,1,generic admitted
+21699,1,fully generated
+21699,1,correct geometry source
+21712,1,generic admitted
+21736,1,fully generated
+21736,1,correct geometry source
+21749,1,generic admitted
+21773,1,fully generated
+21773,1,correct geometry source
+21823,1,generic admitted
+21847,1,fully generated
+21847,1,correct geometry source
+21860,1,generic admitted
+21884,1,fully generated
+21884,1,correct geometry source
+21897,1,generic admitted
+21921,1,fully generated
+21921,1,correct geometry source
+21934,1,generic admitted
+21958,1,fully generated
+21958,1,correct geometry source
+21971,1,generic admitted
+21995,1,fully generated
+21995,1,correct geometry source
+22045,1,generic admitted
+22069,1,fully generated
+22069,1,correct geometry source
+22082,1,generic admitted
+22106,1,fully generated
+22106,1,correct geometry source
+22119,1,generic admitted
+22143,1,fully generated
+22143,1,correct geometry source
+22156,1,generic admitted
+22180,1,fully generated
+22180,1,correct geometry source
+22193,1,generic admitted
+22217,1,fully generated
+22217,1,correct geometry source
+22230,1,generic admitted
+22254,1,fully generated
+22254,1,correct geometry source
+22267,1,generic admitted
+22291,1,fully generated
+22291,1,correct geometry source
+22304,1,generic admitted
+22328,1,fully generated
+22328,1,correct geometry source
+22341,1,generic admitted
+22365,1,fully generated
+22365,1,correct geometry source
+22378,1,generic admitted
+22402,1,fully generated
+22402,1,correct geometry source
+22452,1,generic admitted
+22476,1,fully generated
+22476,1,correct geometry source
+22489,1,generic admitted
+22513,1,fully generated
+22513,1,correct geometry source
+22526,1,generic admitted
+22550,1,fully generated
+22550,1,correct geometry source
+22563,1,generic admitted
+22587,1,fully generated
+22587,1,correct geometry source
+22600,1,generic admitted
+22624,1,fully generated
+22624,1,correct geometry source
+22674,1,generic admitted
+22698,1,fully generated
+22698,1,correct geometry source
+22711,1,generic admitted
+22735,1,fully generated
+22735,1,correct geometry source
+22748,1,generic admitted
+22772,1,fully generated
+22772,1,correct geometry source
+22785,1,generic admitted
+22809,1,fully generated
+22809,1,correct geometry source
+22822,1,generic admitted
+22846,1,fully generated
+22846,1,correct geometry source
+22896,1,generic admitted
+22920,1,fully generated
+22920,1,correct geometry source
+22933,1,generic admitted
+22957,1,fully generated
+22957,1,correct geometry source
+22970,1,generic admitted
+22994,1,fully generated
+22994,1,correct geometry source
+23007,1,generic admitted
+23031,1,fully generated
+23031,1,correct geometry source
+23044,1,generic admitted
+23068,1,fully generated
+23068,1,correct geometry source
+23118,1,generic admitted
+23142,1,fully generated
+23142,1,correct geometry source
+23155,1,generic admitted
+23179,1,fully generated
+23179,1,correct geometry source
+23192,1,generic admitted
+23216,1,fully generated
+23216,1,correct geometry source
+23229,1,generic admitted
+23253,1,fully generated
+23253,1,correct geometry source
+23303,1,generic admitted
+23327,1,fully generated
+23327,1,correct geometry source
+23340,1,generic admitted
+23364,1,fully generated
+23364,1,correct geometry source
+23377,1,generic admitted
+23401,1,fully generated
+23401,1,correct geometry source
+23414,1,generic admitted
+23438,1,fully generated
+23438,1,correct geometry source
+23451,1,generic admitted
+23475,1,fully generated
+23475,1,correct geometry source
+23525,1,generic admitted
+23549,1,fully generated
+23549,1,correct geometry source
+23562,1,generic admitted
+23586,1,fully generated
+23586,1,correct geometry source
+23599,1,generic admitted
+23623,1,fully generated
+23623,1,correct geometry source
+23636,1,generic admitted
+23660,1,fully generated
+23660,1,correct geometry source
+23673,1,generic admitted
+23697,1,fully generated
+23697,1,correct geometry source
+23747,1,generic admitted
+23771,1,fully generated
+23771,1,correct geometry source
+23784,1,generic admitted
+23808,1,fully generated
+23808,1,correct geometry source
+23821,1,generic admitted
+23845,1,fully generated
+23845,1,correct geometry source
+23858,1,generic admitted
+23882,1,fully generated
+23882,1,correct geometry source
+23895,1,generic admitted
+23919,1,fully generated
+23919,1,correct geometry source
+23969,1,generic admitted
+23993,1,fully generated
+23993,1,correct geometry source
+24006,1,generic admitted
+24030,1,fully generated
+24030,1,correct geometry source
+24043,1,generic admitted
+24067,1,fully generated
+24067,1,correct geometry source
+24080,1,generic admitted
+24104,1,fully generated
+24104,1,correct geometry source
+24154,1,generic admitted
+24178,1,fully generated
+24178,1,correct geometry source
+24191,1,generic admitted
+24215,1,fully generated
+24215,1,correct geometry source
+24228,1,generic admitted
+24252,1,fully generated
+24252,1,correct geometry source
+24265,1,generic admitted
+24289,1,fully generated
+24289,1,correct geometry source
+24302,1,generic admitted
+24326,1,fully generated
+24326,1,correct geometry source
+24376,1,generic admitted
+24400,1,fully generated
+24400,1,correct geometry source
+24413,1,generic admitted
+24437,1,fully generated
+24437,1,correct geometry source
+24450,1,generic admitted
+24474,1,fully generated
+24474,1,correct geometry source
+24487,1,generic admitted
+24511,1,fully generated
+24511,1,correct geometry source
+24524,1,generic admitted
+24548,1,fully generated
+24548,1,correct geometry source
+24598,1,generic admitted
+24622,1,fully generated
+24622,1,correct geometry source
+24635,1,generic admitted
+24659,1,fully generated
+24659,1,correct geometry source
+24672,1,generic admitted
+24696,1,fully generated
+24696,1,correct geometry source
+24709,1,generic admitted
+24733,1,fully generated
+24733,1,correct geometry source
+24746,1,generic admitted
+24770,1,fully generated
+24770,1,correct geometry source
+24820,1,generic admitted
+24844,1,fully generated
+24844,1,correct geometry source
+24857,1,generic admitted
+24881,1,fully generated
+24881,1,correct geometry source
+24894,1,generic admitted
+24918,1,fully generated
+24918,1,correct geometry source
+24931,1,generic admitted
+24955,1,fully generated
+24955,1,correct geometry source
+25005,1,generic admitted
+25029,1,fully generated
+25029,1,correct geometry source
+25042,1,generic admitted
+25066,1,fully generated
+25066,1,correct geometry source
+25079,1,generic admitted
+25103,1,fully generated
+25103,1,correct geometry source
+25116,1,generic admitted
+25140,1,fully generated
+25140,1,correct geometry source
+25153,1,generic admitted
+25177,1,fully generated
+25177,1,correct geometry source
+25227,1,generic admitted
+25251,1,fully generated
+25251,1,correct geometry source
+25264,1,generic admitted
+25288,1,fully generated
+25288,1,correct geometry source
+25301,1,generic admitted
+25325,1,fully generated
+25325,1,correct geometry source
+25338,1,generic admitted
+25362,1,fully generated
+25362,1,correct geometry source
+25375,1,generic admitted
+25399,1,fully generated
+25399,1,correct geometry source
+25449,1,generic admitted
+25473,1,fully generated
+25473,1,correct geometry source
+25486,1,generic admitted
+25510,1,fully generated
+25510,1,correct geometry source
+25523,1,generic admitted
+25547,1,fully generated
+25547,1,correct geometry source
+25560,1,generic admitted
+25584,1,fully generated
+25584,1,correct geometry source
+25597,1,generic admitted
+25621,1,fully generated
+25621,1,correct geometry source
+25671,1,generic admitted
+25695,1,fully generated
+25695,1,correct geometry source
+25708,1,generic admitted
+25732,1,fully generated
+25732,1,correct geometry source
+25745,1,generic admitted
+25769,1,fully generated
+25769,1,correct geometry source
+25782,1,generic admitted
+25806,1,fully generated
+25806,1,correct geometry source
+25856,1,generic admitted
+25880,1,fully generated
+25880,1,correct geometry source
+25893,1,generic admitted
+25917,1,fully generated
+25917,1,correct geometry source
+25930,1,generic admitted
+25954,1,fully generated
+25954,1,correct geometry source
+25967,1,generic admitted
+25991,1,fully generated
+25991,1,correct geometry source
+26004,1,generic admitted
+26028,1,fully generated
+26028,1,correct geometry source
+26078,1,generic admitted
+26102,1,fully generated
+26102,1,correct geometry source
+26115,1,generic admitted
+26139,1,fully generated
+26139,1,correct geometry source
+26152,1,generic admitted
+26176,1,fully generated
+26176,1,correct geometry source
+26189,1,generic admitted
+26213,1,fully generated
+26213,1,correct geometry source
+26226,1,generic admitted
+26250,1,fully generated
+26250,1,correct geometry source
+26300,1,generic admitted
+26324,1,fully generated
+26324,1,correct geometry source
+26337,1,generic admitted
+26361,1,fully generated
+26361,1,correct geometry source
+26374,1,generic admitted
+26398,1,fully generated
+26398,1,correct geometry source
+26411,1,generic admitted
+26435,1,fully generated
+26435,1,correct geometry source
+26448,1,generic admitted
+26472,1,fully generated
+26472,1,correct geometry source
+26522,1,generic admitted
+26546,1,fully generated
+26546,1,correct geometry source
+26559,1,generic admitted
+26583,1,fully generated
+26583,1,correct geometry source
+26596,1,generic admitted
+26620,1,fully generated
+26620,1,correct geometry source
+26633,1,generic admitted
+26657,1,fully generated
+26657,1,correct geometry source
+26707,1,generic admitted
+26731,1,fully generated
+26731,1,correct geometry source
+26744,1,generic admitted
+26768,1,fully generated
+26768,1,correct geometry source
+26781,1,generic admitted
+26805,1,fully generated
+26805,1,correct geometry source
+26818,1,generic admitted
+26842,1,fully generated
+26842,1,correct geometry source
+26855,1,generic admitted
+26879,1,fully generated
+26879,1,correct geometry source
+26929,1,generic admitted
+26953,1,fully generated
+26953,1,correct geometry source
+26966,1,generic admitted
+26990,1,fully generated
+26990,1,correct geometry source
+27003,1,generic admitted
+27027,1,fully generated
+27027,1,correct geometry source
+27040,1,generic admitted
+27064,1,fully generated
+27064,1,correct geometry source
+27077,1,generic admitted
+27101,1,fully generated
+27101,1,correct geometry source
+27151,1,generic admitted
+27175,1,fully generated
+27175,1,correct geometry source
+27188,1,generic admitted
+27212,1,fully generated
+27212,1,correct geometry source
+27225,1,generic admitted
+27249,1,fully generated
+27249,1,correct geometry source
+27262,1,generic admitted
+27286,1,fully generated
+27286,1,correct geometry source
+27299,1,generic admitted
+27323,1,fully generated
+27323,1,correct geometry source
+27373,1,generic admitted
+27397,1,fully generated
+27397,1,correct geometry source
+27410,1,generic admitted
+27434,1,fully generated
+27434,1,correct geometry source
+27447,1,generic admitted
+27471,1,fully generated
+27471,1,correct geometry source
+27484,1,generic admitted
+27508,1,fully generated
+27508,1,correct geometry source
+27521,1,generic admitted
+27545,1,fully generated
+27545,1,correct geometry source
+27558,1,generic admitted
+27582,1,fully generated
+27582,1,correct geometry source
+27595,1,generic admitted
+27619,1,fully generated
+27619,1,correct geometry source
+27632,1,generic admitted
+27656,1,fully generated
+27656,1,correct geometry source
+27669,1,generic admitted
+27693,1,fully generated
+27693,1,correct geometry source
+27706,1,generic admitted
+27730,1,fully generated
+27730,1,correct geometry source
+27780,1,generic admitted
+27804,1,fully generated
+27804,1,correct geometry source
+27817,1,generic admitted
+27841,1,fully generated
+27841,1,correct geometry source
+27854,1,generic admitted
+27878,1,fully generated
+27878,1,correct geometry source
+27891,1,generic admitted
+27915,1,fully generated
+27915,1,correct geometry source
+27928,1,generic admitted
+27952,1,fully generated
+27952,1,correct geometry source
+28002,1,generic admitted
+28026,1,fully generated
+28026,1,correct geometry source
+28039,1,generic admitted
+28063,1,fully generated
+28063,1,correct geometry source
+28076,1,generic admitted
+28100,1,fully generated
+28100,1,correct geometry source
+28113,1,generic admitted
+28137,1,fully generated
+28137,1,correct geometry source
+28150,1,generic admitted
+28174,1,fully generated
+28174,1,correct geometry source
+28224,1,generic admitted
+28248,1,fully generated
+28248,1,correct geometry source
+28261,1,generic admitted
+28285,1,fully generated
+28285,1,correct geometry source
+28298,1,generic admitted
+28322,1,fully generated
+28322,1,correct geometry source
+28335,1,generic admitted
+28359,1,fully generated
+28359,1,correct geometry source
+28372,1,generic admitted
+28396,1,fully generated
+28396,1,correct geometry source
+28434,1,write data
+28434,1,budget nonnegative

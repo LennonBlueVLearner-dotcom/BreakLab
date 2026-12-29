@@ -1,0 +1,42 @@
+frame,pass,check
+18,1,U01-Chest
+25,1,U02-Blast
+25,1,uses actual source geometry
+32,1,U03-BlastUI
+32,1,uses actual source geometry
+39,1,U04-Shatter
+39,1,uses actual source geometry
+46,1,U05-Pierce
+46,1,uses actual source geometry
+53,1,U06-Splinter
+53,1,uses actual source geometry
+60,1,U07-Lift
+60,1,uses actual source geometry
+67,1,U08-Material
+67,1,uses actual source geometry
+67,1,original material retained
+74,1,U09-Wheel
+81,1,U10-Jade
+81,1,uses actual source geometry
+88,1,U11-RingExit
+88,1,uses actual source geometry
+88,1,original material retained
+95,1,U12-Lantern
+102,1,U13-LanternSplit
+102,1,uses actual source geometry
+102,1,original material retained
+109,1,U14-LanternLift
+109,1,uses actual source geometry
+116,1,U15-Assembly
+123,1,U16-AssemblyBurst
+123,1,uses actual source geometry
+123,1,original material retained
+130,1,U17-AssemblyFlight
+130,1,uses actual source geometry
+130,1,original material retained
+137,1,U18-Landed
+137,1,uses actual source geometry
+137,1,original material retained
+144,1,all frame files written
+144,1,write data
+144,1,budget nonnegative

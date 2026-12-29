@@ -1,0 +1,81 @@
+{
+  "package": "BurstLite-UE59-Win64.zip",
+  "sha256": "e84f387ab6e0233e18936fb72a8d76fa54d5ff723b6fc5855b9662f7f5fa4675",
+  "version": "2.0.0",
+  "editorBuildId": "61469031",
+  "host": {
+    "FileVersion": 3,
+    "EngineAssociation": "5.9",
+    "Plugins": [
+      {
+        "Name": "BurstLite",
+        "Enabled": true
+      },
+      {
+        "Name": "ProceduralMeshComponent",
+        "Enabled": true
+      },
+      {
+        "Name": "AndroidFileServer",
+        "Enabled": false
+      },
+      {
+        "Name": "PythonScriptPlugin",
+        "Enabled": true,
+        "TargetAllowList": [
+          "Editor"
+        ]
+      }
+    ]
+  },
+  "assets": [
+    "BREAKLAB_BLUEPRINT BP_BurstWindow  M_BL_Pane",
+    "BREAKLAB_BLUEPRINT BP_BurstVase  MID_M_BL_Glaze_0",
+    "BREAKLAB_BLUEPRINT BP_BurstAny swap=OK snapshots=1",
+    "BREAKLAB_ASSETS_OK"
+  ],
+  "automation": [
+    {
+      "fullTestPath": "BurstLite.Geometry.CoverageAndBudgets",
+      "state": "Success",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "fullTestPath": "BurstLite.Geometry.HitQueries",
+      "state": "Success",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "fullTestPath": "BurstLite.Geometry.ReplayAndLocality",
+      "state": "Success",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "fullTestPath": "BurstLite.Object.AttachSelection",
+      "state": "Success",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "fullTestPath": "BurstLite.Object.ClosedMeshAndBudget",
+      "state": "Success",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "fullTestPath": "BurstLite.Object.DeterministicPatterns",
+      "state": "Success",
+      "errors": 0,
+      "warnings": 0
+    },
+    {
+      "fullTestPath": "BurstLite.Object.OpenAndSeparateSurfaces",
+      "state": "Success",
+      "errors": 0,
+      "warnings": 0
+    }
+  ]
+}
